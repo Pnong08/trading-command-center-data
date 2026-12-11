@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:50:33.743745Z",
+  "generatedAt": "2026-12-11T10:58:52.356177Z",
   "stocks": [
     {
       "id": "PTT",
@@ -9,10 +9,10 @@
       "currency": "฿",
       "sector": "Energy",
       "inPortfolio": true,
-      "price": 38.4,
-      "changePct": -0.0,
-      "pctFrom52wHigh": -9.65,
-      "score": 18,
+      "price": 37.8,
+      "changePct": -1.56,
+      "pctFrom52wHigh": -11.06,
+      "score": 25,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
@@ -21,7 +21,7 @@
           "กลุ่ม cyclical: ผ่อน Gross Margin เหลือ >28%"
         ]
       },
-      "reason": "ราคา +-0.0% จากปิดก่อนหน้า, ห่างจาก 52w high -9.65% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -1.56% จากปิดก่อนหน้า, ห่างจาก 52w high -11.06% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 36.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -40,10 +40,10 @@
       "currency": "฿",
       "sector": "Transport",
       "inPortfolio": true,
-      "price": 53.0,
-      "changePct": -2.3,
-      "pctFrom52wHigh": -20.02,
-      "score": 35,
+      "price": 52.25,
+      "changePct": -1.42,
+      "pctFrom52wHigh": -21.15,
+      "score": 33,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
@@ -52,7 +52,7 @@
           "กลุ่ม cyclical: ผ่อน Gross Margin เหลือ >28%"
         ]
       },
-      "reason": "ราคา -2.3% จากปิดก่อนหน้า, ห่างจาก 52w high -20.02% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -1.42% จากปิดก่อนหน้า, ห่างจาก 52w high -21.15% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 58.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -60,7 +60,7 @@
       "classification": {
         "status": "WATCHING",
         "rule": "APPROACHING CUT-LOSS",
-        "detail": "-8.6% ห่างจากเกณฑ์ -12% ไม่มาก"
+        "detail": "-9.9% ห่างจากเกณฑ์ -12% ไม่มาก"
       }
     },
     {
@@ -71,17 +71,17 @@
       "currency": "฿",
       "sector": "Technology",
       "inPortfolio": true,
-      "price": 175.5,
-      "changePct": -1.96,
-      "pctFrom52wHigh": -52.82,
-      "score": 60,
+      "price": 169.0,
+      "changePct": -3.7,
+      "pctFrom52wHigh": -54.57,
+      "score": 68,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 1,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -1.96% จากปิดก่อนหน้า, ห่างจาก 52w high -52.82% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -3.7% จากปิดก่อนหน้า, ห่างจาก 52w high -54.57% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 58.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -89,7 +89,7 @@
       "classification": {
         "status": "SELL_NOW",
         "rule": "TAKE-PROFIT",
-        "detail": "วิ่ง +203% จากราคาเข้า เข้าเป้าหมายกำไร"
+        "detail": "วิ่ง +191% จากราคาเข้า เข้าเป้าหมายกำไร"
       }
     },
     {
@@ -100,17 +100,17 @@
       "currency": "฿",
       "sector": "Consumer",
       "inPortfolio": true,
-      "price": 50.75,
-      "changePct": -0.98,
-      "pctFrom52wHigh": -3.38,
-      "score": 17,
+      "price": 51.0,
+      "changePct": 0.49,
+      "pctFrom52wHigh": -2.9,
+      "score": 14,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -0.98% จากปิดก่อนหน้า, ห่างจาก 52w high -3.38% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +0.49% จากปิดก่อนหน้า, ห่างจาก 52w high -2.9% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 66.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -118,7 +118,7 @@
       "classification": {
         "status": "SELL_NOW",
         "rule": "CUT-LOSS",
-        "detail": "หลุด -12% จากราคาเข้า (-23.1%) — hard rule ไม่มีข้อยกเว้น"
+        "detail": "หลุด -12% จากราคาเข้า (-22.7%) — hard rule ไม่มีข้อยกเว้น"
       }
     },
     {
@@ -129,25 +129,25 @@
       "currency": "$",
       "sector": "Technology",
       "inPortfolio": true,
-      "price": 132.82,
-      "changePct": 2.28,
-      "pctFrom52wHigh": -45.34,
-      "score": 55,
+      "price": 125.57,
+      "changePct": -5.46,
+      "pctFrom52wHigh": -48.32,
+      "score": 70,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 4,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +2.28% จากปิดก่อนหน้า, ห่างจาก 52w high -45.34% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -5.46% จากปิดก่อนหน้า, ห่างจาก 52w high -48.32% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 140.0,
       "technicalState": "intact",
       "thesisState": "intact",
       "reviewFlag": false,
       "classification": {
-        "status": "HOLD",
-        "rule": "—",
-        "detail": "อยู่ในกรอบปกติ"
+        "status": "WATCHING",
+        "rule": "APPROACHING CUT-LOSS",
+        "detail": "-10.3% ห่างจากเกณฑ์ -12% ไม่มาก"
       }
     },
     {
@@ -158,17 +158,17 @@
       "currency": "$",
       "sector": "Semiconductor",
       "inPortfolio": false,
-      "price": 739.08,
-      "changePct": 11.11,
-      "pctFrom52wHigh": -41.09,
-      "score": 77,
+      "price": 709.77,
+      "changePct": -3.97,
+      "pctFrom52wHigh": -43.43,
+      "score": 51,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 4,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +11.11% จากปิดก่อนหน้า, ห่างจาก 52w high -41.09% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -3.97% จากปิดก่อนหน้า, ห่างจาก 52w high -43.43% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "retest_confirmed",
       "classification": {
         "status": "BUY_NOW",
@@ -184,17 +184,17 @@
       "currency": "$",
       "sector": "Fintech",
       "inPortfolio": false,
-      "price": 56.81,
-      "changePct": -0.53,
-      "pctFrom52wHigh": -8.99,
-      "score": 9,
+      "price": 54.56,
+      "changePct": -3.96,
+      "pctFrom52wHigh": -12.6,
+      "score": 26,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -0.53% จากปิดก่อนหน้า, ห่างจาก 52w high -8.99% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -3.96% จากปิดก่อนหน้า, ห่างจาก 52w high -12.6% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -210,17 +210,17 @@
       "currency": "$",
       "sector": "Semiconductor",
       "inPortfolio": false,
-      "price": 57.55,
-      "changePct": 3.97,
-      "pctFrom52wHigh": -59.57,
-      "score": 64,
+      "price": 53.28,
+      "changePct": -7.42,
+      "pctFrom52wHigh": -62.57,
+      "score": 80,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 0,
         "evaluated": 3,
         "notes": []
       },
-      "reason": "ราคา +3.97% จากปิดก่อนหน้า, ห่างจาก 52w high -59.57% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -7.42% จากปิดก่อนหน้า, ห่างจาก 52w high -62.57% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -236,17 +236,17 @@
       "currency": "฿",
       "sector": "Healthcare",
       "inPortfolio": false,
-      "price": 20.85,
-      "changePct": -1.65,
-      "pctFrom52wHigh": -1.98,
-      "score": 8,
+      "price": 20.9,
+      "changePct": 0.24,
+      "pctFrom52wHigh": -1.74,
+      "score": 2,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 1,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -1.65% จากปิดก่อนหน้า, ห่างจาก 52w high -1.98% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +0.24% จากปิดก่อนหน้า, ห่างจาก 52w high -1.74% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -262,10 +262,10 @@
       "currency": "฿",
       "sector": "Financials",
       "inPortfolio": false,
-      "price": 154.5,
-      "changePct": -0.32,
-      "pctFrom52wHigh": -2.22,
-      "score": 3,
+      "price": 153.5,
+      "changePct": -0.65,
+      "pctFrom52wHigh": -2.85,
+      "score": 5,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
@@ -274,7 +274,7 @@
           "กลุ่ม Financials: ข้าม Gross Margin ตามกฎข้อ 3.2"
         ]
       },
-      "reason": "ราคา -0.32% จากปิดก่อนหน้า, ห่างจาก 52w high -2.22% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.65% จากปิดก่อนหน้า, ห่างจาก 52w high -2.85% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -290,17 +290,17 @@
       "currency": "$",
       "sector": "Automotive",
       "inPortfolio": false,
-      "price": 349.02,
-      "changePct": -4.3,
-      "pctFrom52wHigh": -30.03,
-      "score": 41,
+      "price": 347.87,
+      "changePct": -0.33,
+      "pctFrom52wHigh": -30.26,
+      "score": 26,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 0,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -4.3% จากปิดก่อนหน้า, ห่างจาก 52w high -30.03% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.33% จากปิดก่อนหน้า, ห่างจาก 52w high -30.26% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -316,17 +316,17 @@
       "currency": "$",
       "sector": "E-commerce",
       "inPortfolio": false,
-      "price": 87.55,
-      "changePct": 0.69,
-      "pctFrom52wHigh": -51.21,
-      "score": 44,
+      "price": 85.29,
+      "changePct": -2.58,
+      "pctFrom52wHigh": -52.47,
+      "score": 52,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +0.69% จากปิดก่อนหน้า, ห่างจาก 52w high -51.21% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -2.58% จากปิดก่อนหน้า, ห่างจาก 52w high -52.47% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "awaiting_retest",
       "classification": {
         "status": "WATCHING",
@@ -342,17 +342,17 @@
       "currency": "฿",
       "sector": "Telecom",
       "inPortfolio": false,
-      "price": 330.0,
-      "changePct": -0.9,
-      "pctFrom52wHigh": -12.69,
-      "score": 14,
+      "price": 328.0,
+      "changePct": -0.61,
+      "pctFrom52wHigh": -13.22,
+      "score": 13,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -0.9% จากปิดก่อนหน้า, ห่างจาก 52w high -12.69% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.61% จากปิดก่อนหน้า, ห่างจาก 52w high -13.22% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -368,22 +368,22 @@
       "currency": "$",
       "sector": "Technology",
       "inPortfolio": false,
-      "price": 651.17,
-      "changePct": -1.43,
-      "pctFrom52wHigh": -16.5,
-      "score": 19,
+      "price": 649.34,
+      "changePct": -0.28,
+      "pctFrom52wHigh": -16.73,
+      "score": 15,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -1.43% จากปิดก่อนหน้า, ห่างจาก 52w high -16.5% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.28% จากปิดก่อนหน้า, ห่างจาก 52w high -16.73% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "WATCHING",
         "rule": "ใกล้เกณฑ์ SCREEN",
-        "detail": "ลง -16% จาก 52w high (เกณฑ์คัดกรอง -20%)"
+        "detail": "ลง -17% จาก 52w high (เกณฑ์คัดกรอง -20%)"
       }
     }
   ]
