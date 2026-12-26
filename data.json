@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:29:45.714161Z",
+  "generatedAt": "2026-12-26T01:27:04.662988Z",
   "stocks": [
     {
       "id": "PTT",
@@ -9,10 +9,10 @@
       "currency": "฿",
       "sector": "Energy",
       "inPortfolio": true,
-      "price": 38.0,
-      "changePct": -0.52,
-      "pctFrom52wHigh": -10.59,
-      "score": 21,
+      "price": 38.1,
+      "changePct": 0.26,
+      "pctFrom52wHigh": -10.35,
+      "score": 19,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
@@ -21,7 +21,7 @@
           "กลุ่ม cyclical: ผ่อน Gross Margin เหลือ >28%"
         ]
       },
-      "reason": "ราคา -0.52% จากปิดก่อนหน้า, ห่างจาก 52w high -10.59% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +0.26% จากปิดก่อนหน้า, ห่างจาก 52w high -10.35% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 36.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -40,9 +40,9 @@
       "currency": "฿",
       "sector": "Transport",
       "inPortfolio": true,
-      "price": 54.0,
-      "changePct": 0.93,
-      "pctFrom52wHigh": -18.51,
+      "price": 53.5,
+      "changePct": -0.93,
+      "pctFrom52wHigh": -19.27,
       "score": 29,
       "fundamentalPass": true,
       "qualityCheck": {
@@ -52,7 +52,7 @@
           "กลุ่ม cyclical: ผ่อน Gross Margin เหลือ >28%"
         ]
       },
-      "reason": "ราคา +0.93% จากปิดก่อนหน้า, ห่างจาก 52w high -18.51% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.93% จากปิดก่อนหน้า, ห่างจาก 52w high -19.27% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 58.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -71,17 +71,17 @@
       "currency": "฿",
       "sector": "Technology",
       "inPortfolio": true,
-      "price": 183.5,
-      "changePct": 2.8,
-      "pctFrom52wHigh": -50.67,
-      "score": 62,
-      "fundamentalPass": true,
+      "price": 190.0,
+      "changePct": 3.54,
+      "pctFrom52wHigh": -48.92,
+      "score": 63,
+      "fundamentalPass": false,
       "qualityCheck": {
-        "passed": 2,
+        "passed": 1,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +2.8% จากปิดก่อนหน้า, ห่างจาก 52w high -50.67% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +3.54% จากปิดก่อนหน้า, ห่างจาก 52w high -48.92% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 58.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -89,7 +89,7 @@
       "classification": {
         "status": "SELL_NOW",
         "rule": "TAKE-PROFIT",
-        "detail": "วิ่ง +216% จากราคาเข้า เข้าเป้าหมายกำไร"
+        "detail": "วิ่ง +228% จากราคาเข้า เข้าเป้าหมายกำไร"
       }
     },
     {
@@ -100,17 +100,17 @@
       "currency": "฿",
       "sector": "Consumer",
       "inPortfolio": true,
-      "price": 51.0,
-      "changePct": 0.49,
-      "pctFrom52wHigh": -2.9,
-      "score": 14,
+      "price": 50.75,
+      "changePct": -0.49,
+      "pctFrom52wHigh": -3.38,
+      "score": 15,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +0.49% จากปิดก่อนหน้า, ห่างจาก 52w high -2.9% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.49% จากปิดก่อนหน้า, ห่างจาก 52w high -3.38% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 66.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -118,7 +118,114 @@
       "classification": {
         "status": "SELL_NOW",
         "rule": "CUT-LOSS",
-        "detail": "หลุด -12% จากราคาเข้า (-22.7%) — hard rule ไม่มีข้อยกเว้น"
+        "detail": "หลุด -12% จากราคาเข้า (-23.1%) — hard rule ไม่มีข้อยกเว้น"
+      }
+    },
+    {
+      "id": "NVDA",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp",
+      "market": "US",
+      "currency": "$",
+      "sector": "Technology",
+      "inPortfolio": true,
+      "price": 141.83,
+      "changePct": 0.72,
+      "pctFrom52wHigh": -41.63,
+      "score": 46,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 4,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา +0.72% จากปิดก่อนหน้า, ห่างจาก 52w high -41.63% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "entryPrice": 140.0,
+      "technicalState": "intact",
+      "thesisState": "intact",
+      "reviewFlag": false,
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "อยู่ในกรอบปกติ"
+      }
+    },
+    {
+      "id": "MU",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "market": "US",
+      "currency": "$",
+      "sector": "Semiconductor",
+      "inPortfolio": false,
+      "price": 760.19,
+      "changePct": -1.41,
+      "pctFrom52wHigh": -39.41,
+      "score": 37,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 4,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา -1.41% จากปิดก่อนหน้า, ห่างจาก 52w high -39.41% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "retest_confirmed",
+      "classification": {
+        "status": "BUY_NOW",
+        "rule": "BUY TRIGGER ครบ",
+        "detail": "ผ่าน fundamental + technical ยืนยันแล้ว"
+      }
+    },
+    {
+      "id": "PYPL",
+      "symbol": "PYPL",
+      "name": "PayPal Holdings",
+      "market": "US",
+      "currency": "$",
+      "sector": "Fintech",
+      "inPortfolio": false,
+      "price": 57.17,
+      "changePct": 1.33,
+      "pctFrom52wHigh": -8.42,
+      "score": 12,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 2,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา +1.33% จากปิดก่อนหน้า, ห่างจาก 52w high -8.42% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
+      "id": "INTC",
+      "symbol": "INTC",
+      "name": "Intel Corp",
+      "market": "US",
+      "currency": "$",
+      "sector": "Semiconductor",
+      "inPortfolio": false,
+      "price": 57.07,
+      "changePct": -1.6,
+      "pctFrom52wHigh": -59.91,
+      "score": 54,
+      "fundamentalPass": false,
+      "qualityCheck": {
+        "passed": 0,
+        "evaluated": 3,
+        "notes": []
+      },
+      "reason": "ราคา -1.6% จากปิดก่อนหน้า, ห่างจาก 52w high -59.91% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
       }
     },
     {
@@ -129,17 +236,17 @@
       "currency": "฿",
       "sector": "Healthcare",
       "inPortfolio": false,
-      "price": 20.25,
-      "changePct": -0.49,
-      "pctFrom52wHigh": -4.8,
-      "score": 6,
+      "price": 20.35,
+      "changePct": 0.49,
+      "pctFrom52wHigh": -4.33,
+      "score": 5,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 1,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา -0.49% จากปิดก่อนหน้า, ห่างจาก 52w high -4.8% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +0.49% จากปิดก่อนหน้า, ห่างจาก 52w high -4.33% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -156,9 +263,9 @@
       "sector": "Financials",
       "inPortfolio": false,
       "price": 156.0,
-      "changePct": 1.63,
+      "changePct": 0.0,
       "pctFrom52wHigh": -1.27,
-      "score": 8,
+      "score": 1,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
@@ -167,12 +274,64 @@
           "กลุ่ม Financials: ข้าม Gross Margin ตามกฎข้อ 3.2"
         ]
       },
-      "reason": "ราคา +1.63% จากปิดก่อนหน้า, ห่างจาก 52w high -1.27% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +0.0% จากปิดก่อนหน้า, ห่างจาก 52w high -1.27% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
         "rule": "—",
         "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
+      "id": "TSLA",
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
+      "market": "US",
+      "currency": "$",
+      "sector": "Automotive",
+      "inPortfolio": false,
+      "price": 393.52,
+      "changePct": -0.13,
+      "pctFrom52wHigh": -19.54,
+      "score": 16,
+      "fundamentalPass": false,
+      "qualityCheck": {
+        "passed": 0,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา -0.13% จากปิดก่อนหน้า, ห่างจาก 52w high -19.54% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "WATCHING",
+        "rule": "ใกล้เกณฑ์ SCREEN",
+        "detail": "ลง -20% จาก 52w high (เกณฑ์คัดกรอง -20%)"
+      }
+    },
+    {
+      "id": "BABA",
+      "symbol": "BABA",
+      "name": "Alibaba Group",
+      "market": "US",
+      "currency": "$",
+      "sector": "E-commerce",
+      "inPortfolio": false,
+      "price": 85.29,
+      "changePct": 0.2,
+      "pctFrom52wHigh": -52.47,
+      "score": 43,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 2,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา +0.2% จากปิดก่อนหน้า, ห่างจาก 52w high -52.47% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "awaiting_retest",
+      "classification": {
+        "status": "WATCHING",
+        "rule": "รอ TECHNICAL TRIGGER",
+        "detail": "fundamental ผ่านแล้ว รอจังหวะ retest/BOS"
       }
     },
     {
@@ -183,17 +342,43 @@
       "currency": "฿",
       "sector": "Telecom",
       "inPortfolio": false,
-      "price": 342.0,
-      "changePct": 0.88,
-      "pctFrom52wHigh": -9.51,
-      "score": 11,
+      "price": 340.0,
+      "changePct": -0.58,
+      "pctFrom52wHigh": -10.04,
+      "score": 10,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +0.88% จากปิดก่อนหน้า, ห่างจาก 52w high -9.51% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.58% จากปิดก่อนหน้า, ห่างจาก 52w high -10.04% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
+      "id": "META",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "market": "US",
+      "currency": "$",
+      "sector": "Technology",
+      "inPortfolio": false,
+      "price": 736.89,
+      "changePct": 0.91,
+      "pctFrom52wHigh": -5.43,
+      "score": 8,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 3,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา +0.91% จากปิดก่อนหน้า, ห่างจาก 52w high -5.43% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
