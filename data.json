@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:00:20.398977Z",
+  "generatedAt": "2026-12-31T01:48:34.798935Z",
   "stocks": [
     {
       "id": "PTT",
@@ -9,10 +9,10 @@
       "currency": "฿",
       "sector": "Energy",
       "inPortfolio": true,
-      "price": 38.8,
-      "changePct": 1.57,
-      "pctFrom52wHigh": -8.71,
-      "score": 23,
+      "price": 38.7,
+      "changePct": -0.26,
+      "pctFrom52wHigh": -8.94,
+      "score": 18,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
@@ -21,7 +21,7 @@
           "กลุ่ม cyclical: ผ่อน Gross Margin เหลือ >28%"
         ]
       },
-      "reason": "ราคา +1.57% จากปิดก่อนหน้า, ห่างจาก 52w high -8.71% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.26% จากปิดก่อนหน้า, ห่างจาก 52w high -8.94% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 36.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -40,10 +40,10 @@
       "currency": "฿",
       "sector": "Transport",
       "inPortfolio": true,
-      "price": 54.0,
-      "changePct": 1.41,
-      "pctFrom52wHigh": -18.51,
-      "score": 30,
+      "price": 53.0,
+      "changePct": -1.85,
+      "pctFrom52wHigh": -20.02,
+      "score": 33,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
@@ -52,15 +52,15 @@
           "กลุ่ม cyclical: ผ่อน Gross Margin เหลือ >28%"
         ]
       },
-      "reason": "ราคา +1.41% จากปิดก่อนหน้า, ห่างจาก 52w high -18.51% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -1.85% จากปิดก่อนหน้า, ห่างจาก 52w high -20.02% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 58.0,
       "technicalState": "intact",
       "thesisState": "intact",
       "reviewFlag": true,
       "classification": {
         "status": "WATCHING",
-        "rule": "TIME-BASED REVIEW",
-        "detail": "ถือมาหลายไตรมาส ยังไม่ถึงเป้า — ทบทวนธีสิส"
+        "rule": "APPROACHING CUT-LOSS",
+        "detail": "-8.6% ห่างจากเกณฑ์ -12% ไม่มาก"
       }
     },
     {
@@ -71,17 +71,17 @@
       "currency": "฿",
       "sector": "Technology",
       "inPortfolio": true,
-      "price": 192.0,
-      "changePct": 0.52,
-      "pctFrom52wHigh": -48.39,
-      "score": 51,
+      "price": 195.5,
+      "changePct": 1.82,
+      "pctFrom52wHigh": -47.45,
+      "score": 55,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 1,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +0.52% จากปิดก่อนหน้า, ห่างจาก 52w high -48.39% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +1.82% จากปิดก่อนหน้า, ห่างจาก 52w high -47.45% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 58.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -89,7 +89,7 @@
       "classification": {
         "status": "SELL_NOW",
         "rule": "TAKE-PROFIT",
-        "detail": "วิ่ง +231% จากราคาเข้า เข้าเป้าหมายกำไร"
+        "detail": "วิ่ง +237% จากราคาเข้า เข้าเป้าหมายกำไร"
       }
     },
     {
@@ -100,17 +100,17 @@
       "currency": "฿",
       "sector": "Consumer",
       "inPortfolio": true,
-      "price": 51.75,
-      "changePct": 1.97,
-      "pctFrom52wHigh": -1.47,
-      "score": 19,
+      "price": 51.0,
+      "changePct": -1.45,
+      "pctFrom52wHigh": -2.9,
+      "score": 18,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +1.97% จากปิดก่อนหน้า, ห่างจาก 52w high -1.47% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -1.45% จากปิดก่อนหน้า, ห่างจาก 52w high -2.9% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "entryPrice": 66.0,
       "technicalState": "intact",
       "thesisState": "intact",
@@ -118,7 +118,7 @@
       "classification": {
         "status": "SELL_NOW",
         "rule": "CUT-LOSS",
-        "detail": "หลุด -12% จากราคาเข้า (-21.6%) — hard rule ไม่มีข้อยกเว้น"
+        "detail": "หลุด -12% จากราคาเข้า (-22.7%) — hard rule ไม่มีข้อยกเว้น"
       }
     },
     {
@@ -129,17 +129,17 @@
       "currency": "฿",
       "sector": "Healthcare",
       "inPortfolio": false,
-      "price": 20.6,
-      "changePct": 0.98,
-      "pctFrom52wHigh": -3.15,
-      "score": 6,
+      "price": 20.55,
+      "changePct": -0.24,
+      "pctFrom52wHigh": -3.39,
+      "score": 4,
       "fundamentalPass": false,
       "qualityCheck": {
         "passed": 1,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +0.98% จากปิดก่อนหน้า, ห่างจาก 52w high -3.15% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.24% จากปิดก่อนหน้า, ห่างจาก 52w high -3.39% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -156,9 +156,9 @@
       "sector": "Financials",
       "inPortfolio": false,
       "price": 157.5,
-      "changePct": 0.96,
+      "changePct": 0.0,
       "pctFrom52wHigh": -0.32,
-      "score": 4,
+      "score": 0,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 2,
@@ -167,7 +167,7 @@
           "กลุ่ม Financials: ข้าม Gross Margin ตามกฎข้อ 3.2"
         ]
       },
-      "reason": "ราคา +0.96% จากปิดก่อนหน้า, ห่างจาก 52w high -0.32% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา +0.0% จากปิดก่อนหน้า, ห่างจาก 52w high -0.32% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
@@ -183,17 +183,17 @@
       "currency": "฿",
       "sector": "Telecom",
       "inPortfolio": false,
-      "price": 345.0,
-      "changePct": 1.17,
-      "pctFrom52wHigh": -8.72,
-      "score": 12,
+      "price": 343.0,
+      "changePct": -0.58,
+      "pctFrom52wHigh": -9.25,
+      "score": 10,
       "fundamentalPass": true,
       "qualityCheck": {
         "passed": 3,
         "evaluated": 5,
         "notes": []
       },
-      "reason": "ราคา +1.17% จากปิดก่อนหน้า, ห่างจาก 52w high -8.72% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "reason": "ราคา -0.58% จากปิดก่อนหน้า, ห่างจาก 52w high -9.25% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
