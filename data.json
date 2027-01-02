@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:58:06.781831Z",
+  "generatedAt": "2027-01-02T02:05:17.570992Z",
   "stocks": [
     {
       "id": "PTT",
@@ -122,6 +122,113 @@
       }
     },
     {
+      "id": "NVDA",
+      "symbol": "NVDA",
+      "name": "NVIDIA Corp",
+      "market": "US",
+      "currency": "$",
+      "sector": "Technology",
+      "inPortfolio": true,
+      "price": 134.85,
+      "changePct": -1.33,
+      "pctFrom52wHigh": -44.5,
+      "score": 51,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 4,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา -1.33% จากปิดก่อนหน้า, ห่างจาก 52w high -44.5% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "entryPrice": 140.0,
+      "technicalState": "intact",
+      "thesisState": "intact",
+      "reviewFlag": false,
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "อยู่ในกรอบปกติ"
+      }
+    },
+    {
+      "id": "MU",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "market": "US",
+      "currency": "$",
+      "sector": "Semiconductor",
+      "inPortfolio": false,
+      "price": 680.03,
+      "changePct": -2.61,
+      "pctFrom52wHigh": -45.79,
+      "score": 47,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 4,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา -2.61% จากปิดก่อนหน้า, ห่างจาก 52w high -45.79% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "retest_confirmed",
+      "classification": {
+        "status": "BUY_NOW",
+        "rule": "BUY TRIGGER ครบ",
+        "detail": "ผ่าน fundamental + technical ยืนยันแล้ว"
+      }
+    },
+    {
+      "id": "PYPL",
+      "symbol": "PYPL",
+      "name": "PayPal Holdings",
+      "market": "US",
+      "currency": "$",
+      "sector": "Fintech",
+      "inPortfolio": false,
+      "price": 54.48,
+      "changePct": -2.44,
+      "pctFrom52wHigh": -12.73,
+      "score": 20,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 2,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา -2.44% จากปิดก่อนหน้า, ห่างจาก 52w high -12.73% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
+      "id": "INTC",
+      "symbol": "INTC",
+      "name": "Intel Corp",
+      "market": "US",
+      "currency": "$",
+      "sector": "Semiconductor",
+      "inPortfolio": false,
+      "price": 55.52,
+      "changePct": -1.86,
+      "pctFrom52wHigh": -61.0,
+      "score": 56,
+      "fundamentalPass": false,
+      "qualityCheck": {
+        "passed": 0,
+        "evaluated": 3,
+        "notes": []
+      },
+      "reason": "ราคา -1.86% จากปิดก่อนหน้า, ห่างจาก 52w high -61.0% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
       "id": "BDMS",
       "symbol": "BDMS",
       "name": "Bangkok Dusit Medical",
@@ -176,6 +283,58 @@
       }
     },
     {
+      "id": "TSLA",
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
+      "market": "US",
+      "currency": "$",
+      "sector": "Automotive",
+      "inPortfolio": false,
+      "price": 389.99,
+      "changePct": 0.63,
+      "pctFrom52wHigh": -14.91,
+      "score": 14,
+      "fundamentalPass": false,
+      "qualityCheck": {
+        "passed": 0,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา +0.63% จากปิดก่อนหน้า, ห่างจาก 52w high -14.91% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
+      "id": "BABA",
+      "symbol": "BABA",
+      "name": "Alibaba Group",
+      "market": "US",
+      "currency": "$",
+      "sector": "E-commerce",
+      "inPortfolio": false,
+      "price": 82.19,
+      "changePct": 0.75,
+      "pctFrom52wHigh": -54.2,
+      "score": 46,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 2,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา +0.75% จากปิดก่อนหน้า, ห่างจาก 52w high -54.2% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "awaiting_retest",
+      "classification": {
+        "status": "WATCHING",
+        "rule": "รอ TECHNICAL TRIGGER",
+        "detail": "fundamental ผ่านแล้ว รอจังหวะ retest/BOS"
+      }
+    },
+    {
       "id": "ADVANC",
       "symbol": "ADVANC",
       "name": "Advanced Info Service",
@@ -194,6 +353,32 @@
         "notes": []
       },
       "reason": "ราคา -0.58% จากปิดก่อนหน้า, ห่างจาก 52w high -9.25% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
+      "technicalState": "none",
+      "classification": {
+        "status": "HOLD",
+        "rule": "—",
+        "detail": "ยังไม่เข้าเงื่อนไขใดๆ"
+      }
+    },
+    {
+      "id": "META",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "market": "US",
+      "currency": "$",
+      "sector": "Technology",
+      "inPortfolio": false,
+      "price": 703.13,
+      "changePct": -0.29,
+      "pctFrom52wHigh": -9.77,
+      "score": 9,
+      "fundamentalPass": true,
+      "qualityCheck": {
+        "passed": 3,
+        "evaluated": 5,
+        "notes": []
+      },
+      "reason": "ราคา -0.29% จากปิดก่อนหน้า, ห่างจาก 52w high -9.77% (ยังไม่ต่อ News API — เป็นสรุปจากตัวเลขราคาเท่านั้น)",
       "technicalState": "none",
       "classification": {
         "status": "HOLD",
